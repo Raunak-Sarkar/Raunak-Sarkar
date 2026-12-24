@@ -4,7 +4,7 @@
 
 # Hi 👋, I'm Raunak Sarkar
 
-### 🚀 Full Stack Developer | Competitive Programmer | Designer
+### 🚀 Full Stack Developer |AI Enthusiast | Competitive Programmer | Designer
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=900&lines=Full+Stack+Developer;MERN+Stack+Developer;Competitive+Programmer;Graphic+Designer;Open+Source+Contributor;Always+Learning+New+Things" />
 
@@ -18,11 +18,15 @@
 
 💻 Full Stack Developer specializing in MERN Stack
 
+🤖 Exploring AI Agents, Python, Ollama and MCP Servers
+
+🧠 Working with LLMs and Qwen 1.3B
+
+🎯 Interested in Junior AI Engineer and Forward Deployed Engineer (FDE) roles
+
 🏆 Competitive Programmer
 
 🎨 Graphic Designer & Branding Enthusiast
-
-🌱 Exploring AI, System Design and Modern Web Technologies
 
 ⚡ Passionate about building products that solve real-world problems
 
